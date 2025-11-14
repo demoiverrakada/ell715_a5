@@ -1,0 +1,6 @@
+numpy
+opencv-python
+scikit-learn
+pywavelets
+matplotlib
+tqdm
